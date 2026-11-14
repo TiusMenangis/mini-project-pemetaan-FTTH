@@ -1,0 +1,11 @@
+kode_perangkat,tipe,wilayah,sumber_data,total_core,sisa_core,keterangan_lokasi,latitude,longitude
+CPU1-ODC-01,ODC,Cepu,Auto-Sync NMS,144,48,Simpang Jl. Pemuda Cepu,-7.148912,111.591245
+CPU1-01-ODP01,ODP,Cepu,Auto-Sync NMS,8,3,Tiang PLN Depan Pasar Cepu,-7.150234,111.593410
+CPU1-01-ODP02,ODP,Cepu,Auto-Sync NMS,8,1,Pertigaan Jl. Diponegoro,-7.152890,111.595620
+CPU1-02-ODP03,ODP,Cepu,Manual Survey,16,7,Area Perumahan Cepu Permai,-7.145610,111.588930
+CPU1-02-ODP04,ODP,Cepu,Auto-Sync NMS,8,0,Jl. Raya Cepu - Blora KM 2,-7.142315,111.584120
+KSM1-ODC-01,ODC,Kasiman,Auto-Sync NMS,96,36,Perempatan Jl. Raya Kasiman,-7.141820,111.618450
+KSM1-01-ODP01,ODP,Kasiman,Auto-Sync NMS,8,4,Depan Balai Desa Kasiman,-7.140115,111.621340
+KSM1-01-ODP02,ODP,Kasiman,Manual Survey,8,2,Pertigaan Arah Tambakromo,-7.137890,111.624810
+KSM1-02-ODP03,ODP,Kasiman,Auto-Sync NMS,16,9,Jl. Raya Kasiman - Malo,-7.144520,111.627900
+PDG1-01-ODP01,ODP,Padangan,Auto-Sync NMS,8,5,Jembatan Bengawan Solo Padangan,-7.154120,111.608730
